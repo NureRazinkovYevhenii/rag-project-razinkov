@@ -1,0 +1,20 @@
+[corpus]
+source = "https://data.rada.gov.ua/go/laws-texts"
+license = "CC BY 4.0"
+language = "uk"
+document_unit = "article"
+target_documents = 1000
+chunk_tokens = 320
+overlap_tokens = 48
+
+[search]
+encoder = "intfloat/multilingual-e5-small"
+dimensions = 384
+distance = "cosine"
+storage = "data/qdrant"
+rrf_k = 60
+context_chunks = 4
+
+[generation]
+model = "qwen2.5:7b"
+temperature = 0
