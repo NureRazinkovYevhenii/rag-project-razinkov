@@ -1,0 +1,9 @@
+{
+  "weight": 0.0,
+  "count": 1521,
+  "dimensions": 384,
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "corpus": "506395b551fe1c59e11a7d9e7cd797f245367acc04b1c04ce744e3d59e744534",
+  "distance": "cosine"
+}

@@ -1,0 +1,6 @@
+-r requirements-lab2.txt
+torch==2.10.0
+sentence-transformers==5.2.2
+transformers==4.57.6
+sentencepiece==0.2.1
+qdrant-client==1.16.2
